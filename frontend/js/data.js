@@ -1,4 +1,4 @@
-/* ==========================================================
+﻿/* ==========================================================
    data.js – mock data + localStorage "database" layer
    Phase 1 has no back-end, so we simulate it in the browser.
    In Phase 2 every function in the Store object will be
@@ -31,12 +31,6 @@ const Store = {
   /* ---------- seed ---------- */
   init() {
     if (!this._get("pb_venues")) this._set("pb_venues", VENUE_SEED);
-    if (!this._get("pb_users")) {
-      this._set("pb_users", [
-        { id: 1, name: "Admin",       email: "admin@playbook.com", password: "admin123", role: "admin" },
-        { id: 2, name: "Demo Player", email: "demo@playbook.com",  password: "demo123",  role: "user" }
-      ]);
-    }
     if (!this._get("pb_bookings")) this._set("pb_bookings", []);
   },
 
