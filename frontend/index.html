@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -16,7 +16,8 @@
       <p>Football pitches, padel courts, tennis, basketball and more. Pick a venue, choose a free hour, and you are ready to play.</p>
       <div class="hero-actions">
         <a class="btn light" href="venues.html">Browse venues</a>
-        <a class="btn btn-outline" href="login.html">Create account</a>
+        <a class="btn btn-outline" id="heroSignup" href="login.html">Create account</a>
+        <script>try { if (localStorage.getItem("pb_session")) document.getElementById("heroSignup").style.display = "none"; } catch (e) {}</script>
       </div>
     </div>
   </section>

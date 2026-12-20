@@ -1,4 +1,4 @@
-/* ==========================================================
+﻿/* ==========================================================
    PlayBook – Sports Venue Booking
    Shared stylesheet (mobile-first, responsive)
    Breakpoints: tablet >= 768px, desktop >= 1024px
@@ -94,6 +94,7 @@ p { margin: 0 0 1em; }
 .nav-links a.active { color: var(--green-600); }
 .nav-links a:hover { text-decoration: none; color: var(--green-600); }
 .nav-links .btn { margin-top: 10px; color: #fff; border-bottom: 0; }
+.nav-links .btn-outline { color: var(--green-700); }
 .user-chip { color: var(--ink-500); font-size: .9rem; padding: 12px 8px; }
 
 /* ---------- 5. Hero ---------- */
