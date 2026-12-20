@@ -1,0 +1,30 @@
+{
+  "name": "playbook-auth-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PlayBook authentication and API protection module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "set-admin": "node scripts/set-admin.js",
+    "test": "node --test",
+    "test:e2e": "node tests/e2e/run.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "firebase-admin": "^13.5.0",
+    "helmet": "^8.1.0"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3",
+    "nodemon": "^3.1.10"
+  }
+}

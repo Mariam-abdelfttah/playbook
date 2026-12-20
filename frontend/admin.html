@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin – PlayBook</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="container section">
+    <h1>Admin dashboard</h1>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="admin-grid" style="margin-top:24px">
+      <!-- add / edit venue -->
+      <section class="card card-pad">
+        <h2 id="formTitle">Add venue</h2>
+        <form id="venueForm" class="form-stack" novalidate>
+          <input type="hidden" id="vId">
+          <div class="field">
+            <label for="vName">Name</label>
+            <input type="text" id="vName" maxlength="40">
+            <span class="error-text"></span>
+          </div>
+          <div class="field">
+            <label for="vType">Sport</label>
+            <select id="vType">
+              <option>Football</option><option>Tennis</option><option>Basketball</option>
+              <option>Padel</option><option>Swimming</option><option>Volleyball</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="vCity">City</label>
+            <input type="text" id="vCity" maxlength="30">
+            <span class="error-text"></span>
+          </div>
+          <div class="field">
+            <label for="vPrice">Price per hour (EGP)</label>
+            <input type="number" id="vPrice" min="1" step="10">
+            <span class="error-text"></span>
+          </div>
+          <div class="field">
+            <label for="vDesc">Description</label>
+            <textarea id="vDesc" rows="3" maxlength="200"></textarea>
+          </div>
+          <button class="btn btn-block" type="submit" id="saveBtn">Save venue</button>
+          <button class="btn btn-outline btn-block hidden" type="button" id="cancelEdit">Cancel edit</button>
+        </form>
+      </section>
+
+      <div>
+        <h2>Venues</h2>
+        <div class="table-wrap" style="margin-bottom:28px">
+          <table>
+            <thead><tr><th>Name</th><th>Sport</th><th>City</th><th>Price</th><th></th></tr></thead>
+            <tbody id="venueRows"></tbody>
+          </table>
+        </div>
+
+        <h2>All bookings</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>User</th><th>Venue</th><th>Date</th><th>Time</th><th>Status</th><th></th></tr></thead>
+            <tbody id="bookingRows"></tbody>
+          </table>
+        </div>
+        <p class="muted hidden" id="noBookings">No bookings yet.</p>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <!-- Firebase Authentication (compat SDK) + PlayBook adapter. Edit js/firebase-config.js with your project's values. -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/firebase-auth.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

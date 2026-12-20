@@ -1,0 +1,10 @@
+node_modules/
+.env
+backend/secrets/*
+!backend/secrets/README.txt
+frontend/js/firebase-config.js
+.DS_Store
+
+# SQLite database file (each member generates their own)
+backend/db/*.db
+backend/db/*.db-*

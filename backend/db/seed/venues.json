@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Green Arena",
+    "type": "Football",
+    "city": "Alamein",
+    "price": 300,
+    "rating": 4.7,
+    "capacity": "5-a-side",
+    "icon": "⚽",
+    "color": "linear-gradient(135deg,#0b6b3a,#1aa35e)",
+    "desc": "Floodlit 5-a-side artificial turf pitch with changing rooms and parking."
+  },
+  {
+    "id": 2,
+    "name": "Smash Court",
+    "type": "Tennis",
+    "city": "Alamein",
+    "price": 220,
+    "rating": 4.5,
+    "capacity": "Singles / Doubles",
+    "icon": "🎾",
+    "color": "linear-gradient(135deg,#c26a10,#f2a900)",
+    "desc": "Hard court with night lighting and a small spectator area."
+  },
+  {
+    "id": 3,
+    "name": "Hoops Hall",
+    "type": "Basketball",
+    "city": "Cairo",
+    "price": 260,
+    "rating": 4.4,
+    "capacity": "Full court",
+    "icon": "🏀",
+    "color": "linear-gradient(135deg,#a8321f,#e5622f)",
+    "desc": "Indoor air-conditioned court with wooden floor and scoreboard."
+  },
+  {
+    "id": 4,
+    "name": "Padel Pro Club",
+    "type": "Padel",
+    "city": "Alexandria",
+    "price": 350,
+    "rating": 4.9,
+    "capacity": "Doubles",
+    "icon": "🏓",
+    "color": "linear-gradient(135deg,#1e4fa3,#2f6fdb)",
+    "desc": "Panoramic glass padel court. Rackets and balls available for rent."
+  },
+  {
+    "id": 5,
+    "name": "Champions Pitch",
+    "type": "Football",
+    "city": "Cairo",
+    "price": 450,
+    "rating": 4.8,
+    "capacity": "7-a-side",
+    "icon": "⚽",
+    "color": "linear-gradient(135deg,#0a5a47,#13a27f)",
+    "desc": "Large 7-a-side pitch with FIFA-quality turf and a cafe next door."
+  },
+  {
+    "id": 6,
+    "name": "Aqua Lane",
+    "type": "Swimming",
+    "city": "Alamein",
+    "price": 150,
+    "rating": 4.2,
+    "capacity": "25m pool",
+    "icon": "🏊",
+    "color": "linear-gradient(135deg,#0b6fa8,#32b7e6)",
+    "desc": "Heated 25m pool with 6 lanes. Private lane booking per hour."
+  },
+  {
+    "id": 7,
+    "name": "Volley Beach",
+    "type": "Volleyball",
+    "city": "Alamein",
+    "price": 180,
+    "rating": 4.3,
+    "capacity": "Beach court",
+    "icon": "🏐",
+    "color": "linear-gradient(135deg,#d99a1a,#f6cf57)",
+    "desc": "Sand volleyball court steps from the beach."
+  },
+  {
+    "id": 8,
+    "name": "Ace Padel Zone",
+    "type": "Padel",
+    "city": "Cairo",
+    "price": 320,
+    "rating": 4.6,
+    "capacity": "Doubles",
+    "icon": "🏓",
+    "color": "linear-gradient(135deg,#3b3fa8,#6a6cf0)",
+    "desc": "Two outdoor courts, evening discounts and a lounge area."
+  }
+]

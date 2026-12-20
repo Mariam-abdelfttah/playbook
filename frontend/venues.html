@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Venues – PlayBook</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="container section">
+    <h1>Browse venues</h1>
+    <p class="muted">Search by name and narrow results by sport, city or price.</p>
+
+    <form class="card filters" id="filters" novalidate>
+      <div class="field">
+        <label for="fSearch">Search</label>
+        <input type="search" id="fSearch" placeholder="Venue name…">
+      </div>
+      <div class="field">
+        <label for="fSport">Sport</label>
+        <select id="fSport"><option value="">All sports</option></select>
+      </div>
+      <div class="field">
+        <label for="fCity">City</label>
+        <select id="fCity"><option value="">All cities</option></select>
+      </div>
+      <div class="field">
+        <label for="fSort">Sort by</label>
+        <select id="fSort">
+          <option value="rating">Top rated</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </form>
+
+    <div class="results-bar">
+      <strong id="count"></strong>
+      <button class="btn btn-outline btn-sm" id="resetBtn" type="button">Reset filters</button>
+    </div>
+
+    <div class="grid cols-3" id="list"></div>
+    <div class="empty hidden" id="empty">
+      <h3>No venues match your filters</h3>
+      <p>Try a different sport, city or price.</p>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <!-- Firebase Authentication (compat SDK) + PlayBook adapter. Edit js/firebase-config.js with your project's values. -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/firebase-auth.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/venues.js"></script>
+</body>
+</html>

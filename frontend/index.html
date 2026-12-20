@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlayBook – Book sports venues in minutes</title>
+  <meta name="description" content="Find and book football, tennis, padel, basketball and more.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Find a court.<br>Book it in a minute.</h1>
+      <p>Football pitches, padel courts, tennis, basketball and more. Pick a venue, choose a free hour, and you are ready to play.</p>
+      <div class="hero-actions">
+        <a class="btn light" href="venues.html">Browse venues</a>
+        <a class="btn btn-outline" href="login.html">Create account</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <form class="search-card" id="quickSearch" novalidate>
+      <div class="field">
+        <label for="qSport">Sport</label>
+        <select id="qSport"><option value="">All sports</option></select>
+      </div>
+      <div class="field">
+        <label for="qCity">City</label>
+        <select id="qCity"><option value="">All cities</option></select>
+      </div>
+      <div class="field">
+        <label for="qDate">Date</label>
+        <input type="date" id="qDate">
+      </div>
+      <div class="field">
+        <label for="qMax">Max price / hour</label>
+        <input type="number" id="qMax" min="0" step="10" placeholder="e.g. 300">
+      </div>
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <h2>Popular sports</h2>
+      <div class="chips" id="sportChips"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="results-bar" style="margin-top:0">
+        <h2 style="margin:0">Top rated venues</h2>
+        <a href="venues.html">See all →</a>
+      </div>
+      <div class="grid cols-4" id="featured"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="center">How it works</h2>
+      <div class="grid cols-3 steps" style="margin-top:24px">
+        <div class="step"><div><h3>Choose a venue</h3><p class="muted">Filter by sport, city and price to find the right place.</p></div></div>
+        <div class="step"><div><h3>Pick a time slot</h3><p class="muted">See free and taken hours for any date at a glance.</p></div></div>
+        <div class="step"><div><h3>Confirm and play</h3><p class="muted">Your booking appears in My Bookings. Cancel any time.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer"></div>
+
+  <!-- Firebase Authentication (compat SDK) + PlayBook adapter. Edit js/firebase-config.js with your project's values. -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/firebase-auth.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
